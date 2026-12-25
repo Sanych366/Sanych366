@@ -1,16 +1,16 @@
-## Hi there 👋
+# Привет, я Sanych366 👋
 
-<!--
-**Sanych366/Sanych366** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Студент Ступинского филиала МАИ** · Python / C# / SQL · интересуюсь автоматизацией и базами данных
 
-Here are some ideas to get you started:
+## 🚀 Сейчас работаю над
+- 
+- 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Стек
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+
+## 📫 Связаться
+- Email: [Sasa.gvozdyuk@gmail.com]
+- Telegram: [@SanSanych3606]
